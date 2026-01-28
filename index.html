@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>F5M Glitch Screen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ======================
+   GLOBAL STYLES
+====================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0,255,0,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,255,0,0.05) 1px, transparent 1px),
+        #000;
+    background-size: 40px 40px;
+
+    font-family: "Courier New", monospace;
+    color: #00ff66;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ======================
+   LAYOUT
+====================== */
+.container {
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+}
+
+/* ======================
+   TITLE
+====================== */
+.title {
+    font-size: 3.5em;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+    animation: glitch 1.5s infinite;
+}
+
+/* ======================
+   TERMINAL BOX
+====================== */
+.terminal {
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid #00ff66;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 0 20px #00ff66;
+}
+
+/* ======================
+   TEXT COLORS
+====================== */
+.text-main {
+    color: #00ff66;
+}
+
+.text-dim {
+    color: #007733;
+}
+
+/* ======================
+   FOOTER
+====================== */
+.footer {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #00aa55;
+}
+
+/* ======================
+   ANIMATIONS
+====================== */
+@keyframes glitch {
+    0%   { text-shadow: none; }
+    20%  { text-shadow: 2px 0 red; }
+    40%  { text-shadow: -2px 0 blue; }
+    60%  { text-shadow: 2px 0 green; }
+    100% { text-shadow: none; }
+}
+</style>
+</head>
+
+<body>
+
+
+
+
+
+
+
+
+<div class="container">
+
+    <div class="title">HACKED BY F5M</div>
+
+    <div class="terminal">
+        <div class="text-dim">server@system:~$ why?</div>
+
+        <div class="text-main">F5M : accessed successfully</div>
+        <div class="text-main">F5M : visual breach detected</div>
+        <div class="text-main">status : SIMULATION MODE</div>
+        <div class="text-main">message : سلام عليكم :)</div>
+
+        <br>
+
+        <div class="text-dim">[✔] UI Loaded</div>
+        <div class="text-dim">[✔] Glitch Effect Enabled</div>
+        <div class="text-dim">[✖] Real hacking disabled</div>
+    </div>
+
+    <div class="terminal" id="terminal"></div>
+   
+      <div class="title glitch" data-text="HACKED BY F5M">HACKED BY F5M</div>
+   
+
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1167083759716286506/1466179465292943391/Islamic_Nasheed_SlowedReverb.mp3?ex=697bcd88&is=697a7c08&hm=10404e0ae8574b8a646241f86376be13e6834236530da8491baaea5c0db5ea75&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+</div>
+
+</body>
+</html>
